@@ -18,20 +18,20 @@ Perform these steps to build the project (in linux, for other platforms the step
 1. Clone `uxs-tests` repository and enter it
 
     ```bash
-    git clone https://github.com/gbuzykin/uxs-tests.git
-    cd uxs-tests
+    $ git clone https://github.com/gbuzykin/uxs-tests.git
+    $ cd uxs-tests
     ```
 
 2. Initialize and update `uxs` submodule
 
     ```bash
-    git submodule update --init
+    $ git submodule update --init
     ```
 
 3. Create compilation script using `cmake` tool
 
     ```bash
-    cmake --preset default
+    $ cmake --preset default
     ```
    
     Default C & C++ compilers will be used.
@@ -39,19 +39,19 @@ Perform these steps to build the project (in linux, for other platforms the step
 4. Build tests
 
     ```bash
-    cmake --build build
+    $ cmake --build build --config Debug
     ```
 
     To run several parallel processes (e.g. 8) for building use `-j` key
 
     ```bash
-    cmake --build build -j 8
+    $ cmake --build build --config Debug -j 8
     ```
 
 5. Install tests
 
     ```bash
-    cmake --install build --prefix <install-dir>
+    $ cmake --install build --config Debug --prefix <install-dir>
     ```
 
 ## How to Modify Sets of Included and Excluded Test-Cases
@@ -76,9 +76,9 @@ to include in the test session and which to exclude. The most common strings for
 
 Just run resulting executable
 
-    ```bash
-    <install-dir>/bin/uxs-tests -d testdata
-    ```
+```bash
+$ <install-dir>/bin/uxs-tests -d testdata
+```
 
 Some tests can use several parallel threads. To allow more than 1 thread use `-j` key, e.g. `-j 8`.
 
