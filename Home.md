@@ -13,7 +13,7 @@ values are collected to be represented in the form of a table. It's useful for e
 
 ## How to Build `uxs` Library and the Test-Suite
 
-Perform these steps to build the project (in linux, for other platforms the steps are similar):
+Perform these steps to build the project:
 
 1. Clone `uxs-tests` repository and enter it
 
